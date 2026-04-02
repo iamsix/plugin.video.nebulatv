@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<settings>
+  <setting id="username" type="text" label="Username" default=""/>
+  <setting id="password" type="text" label="Password" default="" option="hidden"/>
+  <setting id="quality" type="labelenum" label="Preferred Quality" values="Auto|720p|1080p|4K" default="Auto"/>
+  <setting id="max_resolution" type="enum" label="Max Resolution" values="480p|720p|1080p|2160p|Unlimited" default="Unlimited"/>
+</settings>
